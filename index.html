@@ -69,6 +69,21 @@ body:after{content:"";position:fixed;z-index:-1;inset:0;background:radial-gradie
 .footer-links button{font:10px Arial,sans-serif;color:#b9a9c5}
 @media(min-width:1200px){.lap-dashboard{grid-template-columns:536px 355px;justify-content:start;column-gap:10px}.lap-right-stack{width:355px}.lap-panel{min-height:171px}}
 @media(max-width:760px){.lap-header{padding:10px 15px}.lap-hero{height:auto;min-height:270px;padding:35px 20px 25px;margin:0 -15px}.lap-hero h1{font-size:37px}.lap-dashboard{grid-template-columns:1fr}.lap-right-stack{grid-template-columns:1fr}.lap-feature{height:230px}.alliance-feature{height:115px}main{padding:0 15px 40px}.lap-home-heading{font-size:24px}.lap-panel{min-height:150px}.lap-panel-art img{height:115px}}
+
+/* Consistent violet theme across inner tools and reference sections */
+body{background-color:#0d0716;color:#f5eef9}
+.stat,.card,.tile,.talent,.hub-row,.feature-card,.tool-feature,.tool-list-card,.coming-card,.saved-panel{background:linear-gradient(145deg,#2a1b3b,#1a1027)!important;border-color:#49335d!important;color:#f3eaf8}
+.tile:hover,.talent:hover,.feature-card:hover,.tool-feature:hover{border-color:#a66acb!important;background:linear-gradient(145deg,#3b2451,#211330)!important}
+.tile small,.card p,.hub-row p,.tool-list-card p,.muted,.stat small{color:#c0afcc}
+.nav:hover,.nav.active,.lap-nav .nav:hover,.lap-nav .nav.active{background:#42245b!important;color:#f3dcff!important}
+.btn,.lap-primary{background:linear-gradient(120deg,#8c3cce,#6529a0)!important;color:#fff!important;border-color:#a56ad5!important}
+.btn.secondary,.lap-secondary{background:#2b1740!important;color:#eee3f5!important;border-color:#76518f!important}
+.status{background:#301b45!important;border-color:#78519a!important;color:#d9b3ff!important}
+.result{background:#342044!important;border-color:#8056a0!important}
+.notice{background:#2a1a39!important;border-left-color:#b77ae4!important;color:#e3d4ec!important}
+.field input,.field select{background:#140c20!important;border-color:#503967!important;color:#f3eaf8!important}
+.table th,.table td{border-color:#49335d!important}
+.bar{background:#3a2a48!important}.bar span{background:#bd80ed!important}
 </style></head><body><div class="app"><header class="lap-header"><a class="lap-brand" href="#" onclick="window.theEndHubNavigate('home');return false"><span class="lap-mark"><img src="https://thelaphub.com/assets/Cqs02ouf.webp" alt="THE END HUB"></span><span><b>THE END HUB</b><small>LAST ASYLUM: PLAGUE</small></span></a><nav class="lap-nav" id="nav"><button class="nav active" data-page="home" onclick="window.theEndHubNavigate('home')">Главная</button><button class="nav" data-page="tools" onclick="window.theEndHubNavigate('tools')">Инструменты</button><button class="nav" data-page="codex" onclick="window.theEndHubNavigate('codex')">Кодекс</button><button class="nav" data-page="guides" onclick="window.theEndHubNavigate('guides')">Гайды</button><button class="nav" data-page="hub" onclick="window.theEndHubNavigate('hub')">Хаб</button><button class="nav profile-nav" data-page="profile" onclick="window.theEndHubNavigate('profile')">Профиль</button></nav><button class="mobile-menu" onclick="document.querySelector('.lap-nav').classList.toggle('open')">☰</button></header><main id="main"></main></div>
 <script>
 (()=>{
